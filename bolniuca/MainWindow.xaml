@@ -1,0 +1,51 @@
+﻿<Window x:Class="bolniuca.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:bolniuca"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="500" Width="800">
+    <Grid Margin="0,0,0,-1">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="200"></RowDefinition>
+            <RowDefinition Height="100"></RowDefinition>
+            <RowDefinition Height="200"></RowDefinition>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+        </Grid.ColumnDefinitions>
+        <Label Grid.Column="0" Grid.Row="0" Grid.ColumnSpan="2" Margin="0,0,266,130">Регистрация пользователя</Label>
+        <Label Grid.Column="0" Grid.Row="1" Grid.ColumnSpan="2" Margin="0,0,266,46">вход пользователя</Label>
+        <Label Grid.Column="0" Grid.Row="2" Margin="1,0,266,167" Grid.ColumnSpan="2">Информация о пользователе</Label>
+        <Button Grid.Row="0" Height="20"  Width="200" HorizontalAlignment="Center" VerticalAlignment="Top" Margin="0,175,0,0">Регистрация</Button>
+        <TextBox Width="150" Height="20" Margin="100,32,0,0"  HorizontalAlignment="Left" VerticalAlignment="Top"></TextBox>
+        <TextBox Width="150" Height="20" Margin="100,52,0,0" HorizontalAlignment="Left" VerticalAlignment="Top"></TextBox>
+        <TextBox Width="150" Height="20" Margin="100,72,0,0" HorizontalAlignment="Left" VerticalAlignment="Top"></TextBox>
+        <TextBox Width="150" Height="20" Margin="110,97,0,0"  HorizontalAlignment="Left" VerticalAlignment="Top"></TextBox>
+        <TextBox Width="150" Height="20" Margin="100,120,0,0" HorizontalAlignment="Left" VerticalAlignment="Top"></TextBox>
+        <TextBox Width="150" Height="20" Margin="110,142,0,0" HorizontalAlignment="Left" VerticalAlignment="Top"></TextBox>
+        <Label Margin="10,25,157,145" Width="100" Height="30">Фамилия</Label>
+        <Label Margin="10,45,157,126" Width="100" Height="30">Имя</Label>
+        <Label Margin="10,65,157,105" Width="100" Height="30">Отчество</Label>
+        <Label Margin="10,90,157,80" Width="100" Height="30">Специальность</Label>
+        <Label Margin="10,110,157,60" Width="100" Height="30">Пароль</Label>
+        <Label Margin="10,134,157,36" Width="100" Height="30">Подтверждение</Label>
+        <Label Width="100" Height="30" Margin="1,24,166,46" Grid.Row="1">Id</Label>
+        <Label Width="100" Height="30" Margin="-5,47,172,23" Grid.Row="1">Пароль</Label>
+        <TextBox Height="20" Margin="75,27,52,53" Grid.Row="1"/>
+        <TextBox Height="20" Margin="75,50,52,30" Grid.Row="1"/>
+        <Button Margin="75,75,52,5" Grid.Row="1">Вход</Button>
+        <Label Grid.Row="2" Grid.ColumnSpan="1" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="0,16,0,0" Width="250">dfsdf</Label>
+        <Label Grid.Row="2" Grid.ColumnSpan="1" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="0,36,0,0" Width="250">ghjghj</Label>
+        <Label Grid.Row="2" Grid.ColumnSpan="1" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="0,54,0,0" Width="250">ghjghjghj</Label>
+        <Label Grid.Row="2" Grid.ColumnSpan="1" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="0,74,0,0" Width="250">ghjghjgjh</Label>
+        <Label Grid.Row="2" Grid.ColumnSpan="1" HorizontalAlignment="Left" VerticalAlignment="Top" Width="250" Margin="1,97,0,0">ghjghjghj</Label>
+        <Label Grid.Row="2" Grid.ColumnSpan="1" HorizontalAlignment="Left" VerticalAlignment="Top" Width="250" Margin="1,123,0,0">ghjghjghj</Label>
+
+
+
+    </Grid>
+</Window>
